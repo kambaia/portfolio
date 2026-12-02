@@ -1,0 +1,85 @@
+@import "tailwindcss";
+ /* GooeyNav Responsive */
+
+.gooey-responsive {
+  max-width: calc(100vw - 24px);
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+  .gooey-responsive {
+    --gn-font: 13px !important;
+    --gn-x: 11px !important;
+    --gn-y: 8px !important;
+    --gn-gap: 2px !important;
+    --gn-pad: 5px !important;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .gooey-responsive {
+    --gn-font: 11px !important;
+    --gn-x: 7px !important;
+    --gn-y: 7px !important;
+    --gn-gap: 1px !important;
+    --gn-pad: 4px !important;
+  }
+}
+
+/* Small Mobile */
+@media (max-width: 350px) {
+  .gooey-responsive {
+    --gn-font: 10px !important;
+    --gn-x: 5px !important;
+    --gn-y: 6px !important;
+    --gn-gap: 0px !important;
+    --gn-pad: 3px !important;
+  }
+}
+
+
+/* Hire Me Modal - Custom Red Scrollbar */
+
+.hire-modal-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: #DC2626 transparent;
+  scroll-behavior: smooth;
+}
+
+/* Chrome, Edge, Safari */
+
+.hire-modal-scrollbar::-webkit-scrollbar {
+  width: 5px;
+}
+
+.hire-modal-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+  margin-block: 22px;
+}
+
+.hire-modal-scrollbar::-webkit-scrollbar-thumb {
+  background: linear-gradient(
+    180deg,
+    #F87171,
+    #DC2626,
+    #991B1B
+  );
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.hire-modal-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(
+    180deg,
+    #FCA5A5,
+    #EF4444,
+    #DC2626
+  );
+}
+
+/* Scrollbar corner */
+
+.hire-modal-scrollbar::-webkit-scrollbar-corner {
+  background: transparent;
+}
